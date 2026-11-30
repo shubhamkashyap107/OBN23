@@ -1,0 +1,44 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    /* background-color: pink; */
+}
+
+:root{
+    --my-border : 2px solid black;
+    --my-border-orange : #FF653F
+}
+
+.footer{
+    --footer-bg-color : green;
+}
+
+#heading{
+    border: var(--my-border);
+    height: 10vh;
+    background-color: var(--footer-bg-color);
+}
+
+#main{
+    border: var(--my-border);
+    width: 70vw;
+    background-color: lightblue;
+}
+
+#ad{
+    border: var(--my-border);
+    flex-grow: 3;
+    /* background-color: rgba(112, 14, 14,0.8); */
+    background-color: var(--my-border-orange);
+}
+
+#parent{
+    display: flex;
+    height: 80vh;
+}
+
+#footer{
+    border: var(--footer-bg-color);
+    height: 10vh;
+    background-color: var(--footer-bg-color);
+}
