@@ -1,0 +1,101 @@
+/* #box{
+    height: 200px;
+    width: 200px;
+    border: 1px solid black;
+    animation-name: changeColor;
+    animation-duration: 1s;
+}
+
+
+@keyframes changeColor{
+    from {
+        background-color: red;
+    }
+    to {
+        background-color: green;
+        transform: scale(0.5);
+        transform: rotate(90deg);
+        transform: scale(0.5) rotate(90deg) translateX(500px);
+    }
+} */
+
+
+
+
+/* 
+
+#box{
+    height: 150px;
+    width: 150px;
+    animation-name: moveBox;
+    animation-duration: 4s;
+    position: relative;
+    animation-delay: 2s;
+    animation-iteration-count: 3;
+    animation-direction: alternate;
+}
+
+
+@keyframes moveBox{
+    0%{
+        top: 0px;
+        left: 0px;
+    }
+
+    25%{
+        top: 0px;
+        left: 400px;
+        background-color: yellow;
+    }
+
+    50%{
+        top: 400px;
+        left: 400px;
+        background-color: green;
+    }
+
+    75%{
+        top: 400px;
+        left : 0px;
+        background-color: pink;
+    }
+
+    100%{
+        top: 0px;
+        left: 0px;
+    }
+} */
+
+
+
+#box{
+    height: 150px;
+    width: 150px;
+    background-color: red;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    animation-name: bounce;
+    animation-duration: 3s;
+    
+}
+
+@keyframes bounce{
+    0%{
+        top: 0px;
+        animation-timing-function: ease-in;   /* falling: speeds up */
+    }
+
+    50%{
+        top: 400px;
+        transform: rotate(360deg);
+        animation-timing-function: ease-out;  /* rising: slows down near the top */
+    }
+
+    100%{
+        top: 0px;
+        transform: rotate(-360deg);
+    }
+}
