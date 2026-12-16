@@ -1,0 +1,12 @@
+#cont{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    height: 90vh;
+    width: 100vw;
+    gap: 50px;
+    border: 1px solid red;
+}
+
+.prod{
+    border: 5px solid black;
+}
