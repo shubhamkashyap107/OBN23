@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #ffffff;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+}
+
+/* ---------- Calculator ---------- */
+.calculator {
+    width: fit-content;
+    padding: 24px;
+    background: #000;
+    border-radius: 24px;
+    color: #fff;
+}
+
+/* ---------- Display ---------- */
+.display {
+    min-height: 140px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+    padding: 0 6px 14px;
+}
+
+.expression {
+    width: 100%;
+    min-height: 1.2em;
+    font-size: 24px;
+    color: #8e8e93;
+    margin-bottom: 6px;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.result {
+    font-size: 64px;
+    font-weight: 300;
+    line-height: 1;
+}
+
+/* ---------- Keypad ---------- */
+.keypad {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 11px;
+}
+
+.btn {
+    width: 72px;
+    height: 72px;
+    border: none;
+    border-radius: 50%;
+    background: #333335;
+    color: #fff;
+    font-size: 32px;
+    font-family: inherit;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: filter 0.15s;
+}
+
+.btn:hover {
+    filter: brightness(1.25);
+}
+
+.btn:active {
+    filter: brightness(1.5);
+}
+
+.btn.light {
+    background: #5c5c5f;
+}
+
+.btn.orange {
+    background: #ff9500;
+    font-size: 38px;
+}
+
+.plus-minus {
+    font-size: 26px;
+}
+
+.plus-minus sup {
+    position: relative;
+    top: -4px;
+}
+
+.plus-minus sub {
+    position: relative;
+    bottom: -2px;
+}
