@@ -1,0 +1,84 @@
+#todolist-container{
+    display: flex;
+}
+
+#form-container, #display{
+    /* border: 1px solid black; */
+    height: 90vh;
+    width: 50vw;
+}
+
+#form-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#form{
+    border: 1px solid black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 50%;
+    justify-content: space-evenly;
+    width: 70%;
+    border-radius: 50px;
+}
+
+.card{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    margin: 16px;
+    padding: 16px 20px;
+    border: 1px solid black;
+    border-radius: 20px;
+    background-color: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.textbox{
+    flex: 1;
+    min-width: 0;
+}
+
+.titlebox{
+    margin: 0 0 6px 0;
+    font-size: 1.2rem;
+    font-weight: bold;
+    overflow-wrap: break-word;
+}
+
+.descbox{
+    margin: 0;
+    color: #555;
+    overflow-wrap: break-word;
+}
+
+.btnbox{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.delbtn{
+    width: 30px;
+    height: 30px;
+    border: none;
+    border-radius: 50%;
+    background-color: #e74c3c;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.delbtn:hover{
+    background-color: #c0392b;
+}
+
+.iscompletedcheckbox{
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}

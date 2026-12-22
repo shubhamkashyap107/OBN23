@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todolist</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="container">
+
+        <h1>Todolist</h1>
+
+        <div id="todolist-container">
+
+            <div id="form-container">
+
+
+                <div id="form">
+                    <div style="display: flex; flex-direction: column; width: 80%;">
+                        <label for="title">Title</label>
+                        <input id="title"  type="text">
+                    </div>
+
+                    <div style="display: flex; flex-direction: column; width: 80%;">
+                        <label for="desc">Description</label>
+                        <textarea id="desc"  type="text"></textarea>
+                    </div>
+
+                    <button id="btn">
+                        Add Task
+                    </button>
+                </div>
+
+
+            </div>
+            <div id="display"></div>
+
+        </div>
+    </div>
+
+
+    <script src="./app.js"></script>
+    
+</body>
+</html>
