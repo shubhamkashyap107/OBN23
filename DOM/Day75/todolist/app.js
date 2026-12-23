@@ -27,6 +27,17 @@ for(let item of data)
     const delBtn = document.createElement("button")
 
      delBtn.addEventListener("click", () => {
+
+        const data = JSON.parse(localStorage.getItem("tasks")) ?? []
+
+        const filteredData = data.filter((i) => {
+            return i.id != item.id
+        })
+
+        console.log(filteredData)
+        localStorage.setItem("tasks", JSON.stringify(filteredData))
+
+
         card.remove()
     })
 
@@ -35,10 +46,24 @@ for(let item of data)
     const isCompletedCheckbox = document.createElement("input")
     isCompletedCheckbox.type = "checkbox"
     isCompletedCheckbox.classList.add("iscompletedcheckbox")
+    isCompletedCheckbox.checked = item.isCompleted
 
     isCompletedCheckbox.addEventListener("input", (e) => {
+        const data = JSON.parse(localStorage.getItem("tasks")) ?? []
+
+        const newData = data.map((i) => {
+            if(i.id == item.id)
+            {
+                i.isCompleted = !i.isCompleted
+            }
+            return i
+        })
+
+        localStorage.setItem("tasks", JSON.stringify(newData))
+
         if(e.target.checked)
         {
+
             titleBox.style.textDecoration = "line-through"
             descBox.style.textDecoration = "line-through"
         }
@@ -69,6 +94,9 @@ button.addEventListener("click", () => {
         alert("Please enter all the fields")
         return
     }
+
+    const id = Date.now()
+
     const card = document.createElement("article")
     card.classList.add("card")
 
@@ -87,6 +115,16 @@ button.addEventListener("click", () => {
     const delBtn = document.createElement("button")
 
     delBtn.addEventListener("click", () => {
+        const data = JSON.parse(localStorage.getItem("tasks")) ?? []
+
+        const filteredData = data.filter((item) => {
+            return item.id != id
+        })
+
+        console.log(filteredData)
+        localStorage.setItem("tasks", JSON.stringify(filteredData))
+
+
         card.remove()
     })
 
@@ -97,6 +135,21 @@ button.addEventListener("click", () => {
     isCompletedCheckbox.classList.add("iscompletedcheckbox")
 
     isCompletedCheckbox.addEventListener("input", (e) => {
+
+
+        const data = JSON.parse(localStorage.getItem("tasks")) ?? []
+
+        const newData = data.map((i) => {
+            if(i.id == id)
+            {
+                i.isCompleted = !i.isCompleted
+            }
+            return i
+        })
+
+        localStorage.setItem("tasks", JSON.stringify(newData))
+
+
         if(e.target.checked)
         {
             titleBox.style.textDecoration = "line-through"
@@ -125,7 +178,8 @@ button.addEventListener("click", () => {
     data.push({
         title : titleInput.value.trim(),
         desc : descInput.value.trim(),
-        isCompleted : false
+        isCompleted : false,
+        id
     })
 
     localStorage.setItem("tasks", JSON.stringify(data))
